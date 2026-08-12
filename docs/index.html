@@ -32,6 +32,8 @@
   :root[data-theme=light]{--bg:#f3f7fb;--panel:#ffffff;--panel2:#eef3f8;--line:#d5dee7;
     --txt:#17242f;--muted:#5c6b79;--accent:#0b74c4;--folder:#a5731a;--green:#1a9e57;--red:#c23b3b;
     --code-bg:#eaf0f6;--code-fg:#12303d;color-scheme:light;}
+  /* Reserve classic scrollbar width so first camera load cannot shift centered layout. */
+  html{scrollbar-gutter:stable}
   html,body{transition:background .25s ease,color .25s ease}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--txt);font:14.5px/1.55 system-ui,Segoe UI,Roboto,Arial,sans-serif}
