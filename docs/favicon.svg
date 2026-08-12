@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="GeoNet Landslide Timelapse">
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="#0b1016" stroke="#20303c" stroke-width="1.5"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M11 16 Q26 10 32 15 T53 14" stroke="#39ff88" stroke-width="2.8" opacity="0.75"/>
+    <path d="M11 19 Q26 13 32 18 T53 17" stroke="#4fd6ff" stroke-width="2.2" opacity="0.7"/>
+    <path d="M11 22 Q26 16 32 21 T53 20" stroke="#c06bff" stroke-width="1.7" opacity="0.55"/>
+  </g>
+  <!-- intact slope -->
+  <path d="M10 28 L28 22 L28 52 L10 52 Z" fill="#121b24" stroke="#4fd6ff" stroke-width="2" stroke-linejoin="round"/>
+  <!-- failed / slumped mass -->
+  <path d="M28 24 L46 34 L52 52 L28 52 Z" fill="#0f1a23" stroke="#ffce6b" stroke-width="2" stroke-linejoin="round"/>
+  <!-- debris streaks -->
+  <path d="M30 30 L42 38" fill="none" stroke="#ff6b6b" stroke-width="1.8" stroke-linecap="round" opacity="0.85"/>
+  <path d="M32 36 L46 44" fill="none" stroke="#ff6b6b" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="44" cy="40" r="2.2" fill="#ffce6b"/>
+  <path d="M10 52 H54" stroke="#39ff88" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+</svg>
